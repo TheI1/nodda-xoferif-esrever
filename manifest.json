@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "sdrawkcaB",
+  "version": "1.0",
+  "description": "Forces all pages into RTL bidi override mode.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*.google.com/*"],
+      "js": ["esrever.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
